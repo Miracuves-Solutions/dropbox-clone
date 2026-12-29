@@ -1,130 +1,50 @@
-# Dropbox Clone — White-Label File Sharing & Cloud Storage Platform by Miracuves
+# Dropbox Clone by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
-[![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/dropbox-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/dropbox-clone/#features)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/dropbox-clone/#features)
+Run team file storage with our white-label Dropbox clone: shared workspaces, uploads, sharing links.
 
-**MXDemo** is a production-ready, white-label Dropbox clone: a complete file-sharing & cloud-storage platform with upload, share, preview, and admin console — delivered with **100% source code ownership** in **6 working days**.
+**[See the live demo](https://miracuves.com/dropbox-clone/#demo)** · **[Solution page](https://miracuves.com/dropbox-clone/)** · **[Talk to us](https://miracuves.com/contact/)**
 
-> 📦 **See it running before you talk to anyone.** Live upload app, web console, and admin dashboard — demo credentials are printed on the [solution page](https://miracuves.com/dropbox-clone#demo). No sales call required.
+## Main features
 
----
+- Team Workspaces
+- Folders & File Browsing
+- Upload & File Menu
+- Sharing & Permissions
+- Links for Outsiders
+- Search & Filters
+- Tags, Starred & Trash
+- Quota & Upgrade Prompt
+- Subscription Plans
+- Registration & Login
+- Phone Apps & Alerts
+- Operator Console & Reports
 
-## 🚀 Live Demos
+## Price
 
-| Environment | URL | What you can test |
-|---|---|---|
-| 📱 Mobile App | [mas.mimeld.com](https://mas.mimeld.com) | Upload, share, preview, secure link |
-| 🌐 Web Console | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full file management in browser |
-| 📊 Analytics | [Solution page → Demo](https://miracuves.com/dropbox-clone#demo) | File views, geo, downloads |
-| 🛠️ Admin Dashboard | [Solution page → Demo](https://miracuves.com/dropbox-clone#demo) | Users, plans, abuse, storage |
+| Edition | One-time price (USD) |
+|---|---|
+| Web app | $999 |
+| Web app with Android and iOS apps | $2,499 |
 
-Demo credentials for all environments: **[miracuves.com/dropbox-clone → Demo section](https://miracuves.com/dropbox-clone/#demo)**
+Prices checked 29 December 2026. The [solution page](https://miracuves.com/dropbox-clone/#pricing) always shows the current price.
 
----
+## What is included
 
-## ✨ What Makes This Dropbox Clone Different
+- Full source code, handed over to you
+- Your name, logo and colors
+- Delivery in 6 working days for the ready-made build; custom work is scoped separately
+- 60 days of guidance, 6 months of priority bug fixes and 12 months of Android and iOS compliance updates
 
-Most file-sharing scripts stop at "upload + share link." This platform ships with the features that actually run a file-sharing *business*:
+The full list is in [what's included](https://miracuves.com/dropbox-clone/#included), and common questions are answered in the [FAQ](https://miracuves.com/dropbox-clone/#faq).
 
-- **Up To 100GB Free Transfers** — large-file transfer with no signup needed — same conversion trick WeTransfer pioneered
-- **Secure Links + Expiry** — every share link gets password, expiry, and watermark options — Dropbox Smart Workspace basics
-- **Preview 200+ File Types** — in-browser preview for documents, images, video, audio, code, CAD — what makes web upload useful
-- **E-Signature Built In** — request signatures on PDFs, track signer progress, audit log — saves a SaaS subscription for clients
-- **White-Label Branding** — custom domain, logo, colors on every share page — what agencies need for client work
+## About this repository
 
-## 📦 Core Features
+This is a product overview. The source code is delivered to clients on purchase and is not published here.
 
-**User:** upload & preview · secure share links · expiry controls · password protection · folders · search · e-sign · mobile sync
+## About Miracuves
 
-**Account:** storage usage analytics · recipient analytics · custom branding on shared pages
-
-**Admin:** user management · plans & quotas · storage quotas · abuse takedowns · analytics
-
-## 🏗️ Architecture
-
-```mermaid
-flowchart LR
-    A[Mobile App<br/>Flutter]
-    B[Web Console<br/>Next.js]
-    W[Analytics]
-    AD[Admin Dashboard]
-    A --> G[REST API<br/>Node.js]
-    B --> G
-    W --> G
-    AD --> G
-    G --> DB[(PostgreSQL)]
-    G --> S3[Object Storage<br/>Files]
-    S3 --> CDN[Global CDN]
-    CDN --> B
-    G --> PAY[Stripe]
-```
-
-**Stack:** React/Next.js for web · Flutter mobile · Node.js backend · S3-compatible object storage · Postgres for metadata · Redis for share-link cache · Stripe, regional gateways
-
-## 📋 What’s Included
-
-- ✅ Full source code — backend, web, mobile apps, panels (no encryption, no license locks)
-- ✅ Deployment to your servers & app store submission assistance
-- ✅ Your branding — white-label rename, logo, colors, domain
-- ✅ 60 days post-launch support + 12 months of free updates
-- ✅ Documentation & handover
-
-**Pricing:** from **$2,499**, transparent on the [solution page](https://miracuves.com/dropbox-clone/#features) — no "contact us for quote" games.
-
-## 🆚 Why Not Build From Scratch?
-
-Custom file-sharing platforms run $60k–$250k and 4–8 months. A proven white-label base gets you to market in 6 working days for a fraction of that, with your budget preserved for storage margins and integration outreach.
-
-## 📚 Resources
-
-- 📖 [Dropbox Clone — Full Solution Page](https://miracuves.com/dropbox-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a File Sharing App Cost in 2026?](https://miracuves.com/dropbox-clone#features) pricing breakdown & what's included
-- 📝 [Best Dropbox Clone Script in 2026](https://miracuves.com/dropbox-clone#features) features, pricing & launch guide
-- 🧠 [Large-File Transfers: Conversion to Paid Plans](https://miracuves.com/dropbox-clone#features) freemium math, WeTransfer play
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/dropbox-clone#faq) every claim we make, verified
-- 💻 [Dropbox Clone — Technical Stack](https://miracuves.com/dropbox-clone#techstack) languages, databases, infra, payments, hosting
-- 🔄 [Dropbox Clone — How It Works / User Flow](https://miracuves.com/dropbox-clone#flow) step-by-step product walkthrough
-
-## 🏢 About Miracuves
-
-[Miracuves Solutions](https://miracuves.com) builds white-label clone apps and custom software from Mumbai, India — 90+ ready-made solutions, live demos for every product, transparent pricing, and delivery in 6 working days. Operating since 2010.
-
-**Talk to us:** [WhatsApp](https://wa.me/919830009649) · [Schedule a consultation](https://miracuves.com/schedule-consultation/) · [miracuves.com](https://miracuves.com)
+[Miracuves](https://miracuves.com/) is a software company in Mumbai, India, building ready-made and custom software since 2010. Every figure we publish is explained in our [facts ledger](https://miracuves.com/facts/), and client work is in the [portfolio](https://miracuves.com/portfolio/).
 
 ---
 
-### ⚠️ Note on This Repository
-
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/dropbox-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
-
-*Keywords: dropbox clone, dropbox clone script, file sharing, cloud storage, large file transfer, white label WeTransfer, e-signature, Flutter storage app, Node.js storage*
-
----
-
-<!--
-══════════════════════════════════════════════════
-TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
-══════════════════════════════════════════════════
-{APP_NAME}        Dropbox Clone
-{MX_NAME}         MXDemo
-{CATEGORY}        File Sharing & Cloud Storage Platform
-{DEMO_WEB}        mxdemo.mimeld.com
-{PRICE}           $2,499
-{SLUG}            dropbox-clone
-{SOLUTION_URL}    https://miracuves.com/dropbox-clone/
-{VERTICAL}        storage
-
-See /tmp/verticals/storage.txt for the vertical config used to generate this README.
-══════════════════════════════════════════════════
--->
-
----
-
-## 🏛️ Sovereign Architecture & Institutional Engineering Reference
-
-For technical teams evaluating enterprise-scale deployments, custom white-label licensing, or sovereign source code ownership:
-
-- **100% Full Source Code Ownership:** Production-grade native mobile (iOS/Android) and distributed web microservices deployed to your own private AWS/GCP cloud.
-- **Zero Marketplace Take-Rates:** Retain 100% of platform gross merchandise volume (GMV) and transaction revenue with sovereign billing infrastructure.
+Third-party names and trademarks belong to their owners. Miracuves is not affiliated with, endorsed by or sponsored by them.
